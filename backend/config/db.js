@@ -5,7 +5,7 @@ let memoryServer;
 
 async function connectDB() {
   try {
-    const uri = process.env.MONGO_URI || "mongodb+srv://Mathur:Vedang123@cluster0.voqsb8f.mongodb.net/?appName=Cluster0";
+    const uri = process.env.MONGO_URI || "mongodb+srv://sharmakshitij575:1OnSiXB16Jhzak4Y@cluster0.aupzzzb.mongodb.net/?appName=Cluster0";
     if (uri) {
       await mongoose.connect(uri);
       console.log('Connected to MongoDB:', uri);
